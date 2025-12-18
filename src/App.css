@@ -1,0 +1,160 @@
+:root {
+  --bg: #f6f9ff;
+  --bg-2: #fef6e4;
+  --panel: #ffffff;
+  --border: #e3e8f0;
+  --accent: #ff8f70;
+  --accent-strong: #ff6a88;
+  --text: #1f2a44;
+  --muted: #5b6b7a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 138, 128, 0.16), transparent 26%),
+    radial-gradient(circle at 80% 0%, rgba(255, 175, 123, 0.18), transparent 24%),
+    linear-gradient(135deg, var(--bg) 0%, var(--bg-2) 70%, #f4f9ff 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-header {
+  background: linear-gradient(90deg, #ff9a8b, #ff6a88);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 10px 24px rgba(255, 106, 136, 0.25);
+}
+
+.app-title {
+  margin: 0;
+  color: #ffffff;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.app-inner {
+  background: transparent;
+}
+
+.app-sider {
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+  box-shadow: 6px 0 24px rgba(31, 42, 68, 0.06);
+}
+
+.app-sider .ant-menu-light {
+  background: transparent;
+  border-right: none;
+}
+
+.app-sider .ant-menu-item,
+.app-sider .ant-menu-submenu-title {
+  margin: 6px 8px;
+  border-radius: 10px;
+}
+
+.app-sider .ant-menu-item-selected {
+  background-color: rgba(255, 138, 128, 0.14) !important;
+  color: var(--text);
+}
+
+.app-sider .ant-menu-item-selected .anticon,
+.app-sider .ant-menu-item:hover .anticon {
+  color: var(--accent-strong);
+}
+
+.app-content {
+  padding: 24px;
+  background: transparent;
+}
+
+.content-surface {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 14px 40px rgba(38, 57, 77, 0.18);
+  min-height: calc(100vh - 200px);
+}
+
+.app-footer {
+  background: transparent;
+  color: var(--muted);
+  text-align: center;
+  padding: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.ant-btn-primary {
+  background-image: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  border-color: var(--accent-strong);
+  box-shadow: 0 8px 20px rgba(255, 106, 136, 0.28);
+}
+
+.ant-btn-primary:hover,
+.ant-btn-primary:focus {
+  background-image: linear-gradient(135deg, var(--accent-strong), var(--accent));
+  border-color: var(--accent-strong);
+}
+
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector {
+  background: #f7f9fc !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 2px rgba(255, 138, 128, 0.18) !important;
+}
+
+.ant-input::placeholder,
+.ant-select-selection-placeholder {
+  color: var(--muted) !important;
+}
+
+.ant-modal-content {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 50px rgba(38, 57, 77, 0.2);
+  color: var(--text);
+}
+
+.ant-table {
+  background: #ffffff;
+  color: var(--text);
+}
+
+.ant-table-thead > tr > th {
+  background: #f7f9fc;
+  color: var(--muted);
+  border-color: var(--border);
+}
+
+.ant-table-tbody > tr > td {
+  border-color: var(--border);
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: rgba(255, 138, 128, 0.08);
+}
